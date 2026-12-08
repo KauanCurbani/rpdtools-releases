@@ -1,8 +1,8 @@
-version: 1.2.0
+version: 1.3.0
 files:
-  - url: https://github.com/KauanCurbani/rpdtools-releases/releases/download/downloader-v1.2.0/desktop-1.2.0-setup.exe
-    sha512: T+yk26S/UKnvEGDD15IbiiwCdGM1hlpRWEwt4trjuU2QWKmCNRtrxLwCM+LhrstrSUL+7vfb35zOuRsBBb//ag==
-    size: 131482347
-path: https://github.com/KauanCurbani/rpdtools-releases/releases/download/downloader-v1.2.0/desktop-1.2.0-setup.exe
-sha512: T+yk26S/UKnvEGDD15IbiiwCdGM1hlpRWEwt4trjuU2QWKmCNRtrxLwCM+LhrstrSUL+7vfb35zOuRsBBb//ag==
-releaseDate: '2026-12-08T16:57:47.767Z'
+  - url: https://github.com/KauanCurbani/rpdtools-releases/releases/download/downloader-v1.3.0/desktop-1.3.0-setup.exe
+    sha512: 8SHQxg2V+1CYaCKZfrJhgspFLNPzxgyE/IB7Dol+yQgKtQrjO9TxAPA9nCm9RV2X7MWpyFtSHLwBJ0jDd/ZQxg==
+    size: 131374122
+path: https://github.com/KauanCurbani/rpdtools-releases/releases/download/downloader-v1.3.0/desktop-1.3.0-setup.exe
+sha512: 8SHQxg2V+1CYaCKZfrJhgspFLNPzxgyE/IB7Dol+yQgKtQrjO9TxAPA9nCm9RV2X7MWpyFtSHLwBJ0jDd/ZQxg==
+releaseDate: '2026-12-08T18:18:08.406Z'
